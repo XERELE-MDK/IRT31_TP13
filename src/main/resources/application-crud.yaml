@@ -1,0 +1,15 @@
+spring:
+  main:
+    web-application-type: servlet
+  autoconfigure:
+    exclude: ""
+  datasource:
+    url: jdbc:mariadb://localhost:3306/employee_directory
+    username: springstudent
+    password: springstudent
+  jpa:
+    hibernate:
+      ddl-auto: none
+logging:
+  level:
+    root: info
